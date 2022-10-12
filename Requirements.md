@@ -33,7 +33,7 @@
 - The list of a user's uploaded CAFF files can only be viewed by the same user.
 - Users can only view their own user data.
 ## Integrity
-![image](https://user-images.githubusercontent.com/61427905/195445335-f77e43ae-0f2b-491f-8634-352ab74cedb6.png)
+![image](https://user-images.githubusercontent.com/61427905/195450711-27cae5d9-5a1c-4a85-bc3a-67ee2951b217.png)
 - Only administrators are allowed to modify uploaded CAFF files.
 - Only administrators are allowed to delete any uploaded CAFF file.
 - Only administrators are allowed to delete comments on CAFF files.
@@ -62,7 +62,13 @@
 ### Human
 - Users
 ### Logical
-![image](https://user-images.githubusercontent.com/61427905/195446073-2719a480-c0c7-4cd1-868d-78e722027bf9.png)
+- Web server
+- User data handler
+- CAFF file handler
+- Authentication component
+- User data
+- CAFF files
+![image](https://user-images.githubusercontent.com/61427905/195450756-6678b28c-6fc9-4463-bf54-38c24e90d702.png)
 ## Threats
 ### Spoofing
 | ID | Description |
