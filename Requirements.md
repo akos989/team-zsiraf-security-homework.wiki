@@ -1,6 +1,6 @@
 # Use-Case
 
-# Requirements
+# Functional Requirements
 | ID | Description | Use-case |
 | ------------- | ------------- | ------------- |
 | R1 | Users can register to the webshop | Sign up |
@@ -24,4 +24,27 @@
 | R2 | On the uploaded CAFF file's detailed view users can delete the CAFF file | View uploaded CAFF files, View uploaded CAFF file, Delete CAFF file |
 | R2 | Users with admin rights can delete anyone's uploaded CAFF files | View all CAFF file, Delete CAFF file |
 | R2 | Users with admin rights can modify anyone's uploaded CAFF files | View all CAFF file, Modify CAFF file |
+
+# Security Requirements
+## Confidentiality
+- The list of a user's purchased CAFF files can only be viewed by the same user.
+- The list of a user's uploaded CAFF files can only be viewed by the same user.
+- Users can only view their own user data.
+## Integrity
+- Only administrators are allowed to modify uploaded CAFF files.
+- Only administrators are allowed to delete any uploaded CAFF file.
+- Users can only download CAFF files that they have already purchased.
+- Users can only delete their own uploaded CAFF files.
+- Users can only purchase CAFF files that they haven't already purchased.
+- Users cannot purchase their own uploaded CAFF files.
+- Anyone can comment and view other comments on any CAFF file.
+## Availability
+- Users and administrators can interact with the webshop anytime.
+## Authentication
+- Only logged in users can interact with the webshop.
+- Users shall create their own profiles.
+## Authorization
+- Deletion and modification of CAFF files are based on roles.
+## Auditing
+- Interactions with CAFF files are logged.
 
