@@ -125,4 +125,5 @@ Related threats: T9
 Related threats: T11
 - An ideal solution would be to enable a cloud based DoS protection service
 - Load balancer
+
 These countermeasures are harder to implement so they will not be enabled in the application
