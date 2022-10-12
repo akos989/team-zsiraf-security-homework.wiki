@@ -63,20 +63,40 @@
 ### Logical
 ## Threats
 ### Spoofing
-- Users try to download CAFF files that they haven't purchased
-- Users try to delete other user's CAFF files
-- User try to upload CAFF files as another user
-- Admins try to download CAFF files
+| ID | Description |
+| ------------- | ------------- |
+| T1 | Users try to download CAFF files that they haven't purchased |
+| T2 | Users try to delete other user's CAFF files |
+| T3 | User try to upload CAFF files as another user |
+| T4 | Admins try to download CAFF files |
 ### Tampering
-- Changing the access rights of users
-- Faking unsuccessful authentication to look like it was successful
-- Trying to upload CAFF files with an illegal format
-- Intercepting HTTP responses from the server and replacing CAFF files with different ones
+| ID | Description |
+| ------------- | ------------- |
+| T5 | Changing the access rights of users |
+| T6 | Faking unsuccessful authentication to look like it was successful |
+| T7 | Trying to upload CAFF files with an illegal format |
+| T8 | Intercepting HTTP responses from the server and replacing CAFF files with different ones |
 ### Repudiation
-- Trying to alter logs
+| ID | Description |
+| ------------- | ------------- |
+| T9 | Trying to alter logs |
 ### Information disclosure
-- Intercepting HTTP requests or responses with CAFF file data in them and publish these on other websites
+| ID | Description |
+| ------------- | ------------- |
+| T10 | Intercepting HTTP requests or responses with CAFF file data in them and publish these on other websites |
 ### Denial of Service
-- Buffer overflow attacks: send more traffic to the server than it was build to withstand
+| ID | Description |
+| ------------- | ------------- |
+| T11 | Buffer overflow attacks: send more traffic to the server than it was build to withstand |
 ### Elevation of Privilege
-- Simple user tries to authenticate as administrator
+| ID | Description |
+| ------------- | ------------- |
+| T12 | Simple user tries to authenticate as administrator |
+
+Threat Countermeasures:
+- Authentication
+  - Password (hashed and salted, password policy)
+- Authorization
+  - Roles: simple user, admin
+- HTTPS communication
+- Web server doesn't receive CAFF files until the user purchased them
