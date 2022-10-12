@@ -93,7 +93,7 @@
 | ------------- | ------------- |
 | T12 | Simple user tries to authenticate as administrator |
 
-## Threat Countermeasures:
+## Threat Countermeasures
 ### Authentication
 Related threats: T2, T3, T12
 Countermeasures:
