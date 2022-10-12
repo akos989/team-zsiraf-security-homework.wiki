@@ -94,6 +94,10 @@
 | T12 | Simple user tries to authenticate as administrator |
 
 Threat Countermeasures:
+| Countermeasure description | Related threats |
+| ------------- | ------------- |
+| Web server doesn't receive CAFF files until the user purchased them | T1 |
+
 - Authentication
   - Password (hashed and salted, password policy)
 - Authorization
