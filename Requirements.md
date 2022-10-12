@@ -93,14 +93,36 @@
 | ------------- | ------------- |
 | T12 | Simple user tries to authenticate as administrator |
 
-Threat Countermeasures:
-| Countermeasure description | Related threats |
-| ------------- | ------------- |
-| Web server doesn't receive CAFF files until the user purchased them | T1 |
+## Threat Countermeasures:
+### Authentication
+Related threats: T2, T3, T12
+Countermeasures:
+- Users have to log in to the webshop using email address and password
+- To protect passwords in case of data leaks passwords are stored int a hashed and salted way
+- Password policy is in place to require the users to use more difficult passwords
 
-- Authentication
-  - Password (hashed and salted, password policy)
-- Authorization
-  - Roles: simple user, admin
-- HTTPS communication
+### Authorization
+Related threats: T5, T12
+- Roles in the system: simple user, admin
+- Authorization system works together with authentication which limits the usage rights for the different roles
+
+### HTTPS communication
+Related threats: T8, T10
+- Communication happens over HTTPS to encrypt data
+
+### CAFF files protection
+Related threats: T1, T4, T7
 - Web server doesn't receive CAFF files until the user purchased them
+- Backend server has a module which checks the integrity and legality of the uploaded CAFF and CIFF files
+
+### Logging policy
+Related threats: T9
+- Server logs are stored internally
+- Logs are not visible to any user not even admins
+- Logs are only visible to the maintenance team of the system
+
+### Countermeasures agains DoS attacks
+Related threats: T11
+- An ideal solution would be to enable a cloud based DoS protection service
+- Load balancer
+- These countermeasures are harder to implement so they will not be enabled in the application
