@@ -5,6 +5,7 @@
 | ------------- | ------------- | ------------- |
 | R1 | Users can register to the webshop | Sign up |
 | R2 | Uses can log in the webshop | Log in |
+| R2 | Administrators can log in the webshop | Log in |
 | R1 | Only logged in users can view or modify contents of the application | Log in |
 | R2 | Users can see all the uploaded CAFF files | View all CAFF files |
 | R1 | Users can search CAFF files based on their names | View all CAFF files |
@@ -22,9 +23,9 @@
 | R2 | On the uploaded CAFF file's detailed view users can download CAFF file | View uploaded CAFF files, View uploaded CAFF file, Download CAFF file |
 | R2 | On the uploaded CAFF file's detailed view users can comment CAFF file | View uploaded CAFF files, View uploaded CAFF file, Comment CAFF file |
 | R2 | On the uploaded CAFF file's detailed view users can delete the CAFF file | View uploaded CAFF files, View uploaded CAFF file, Delete CAFF file |
-| R2 | Users with admin rights can delete anyone's uploaded CAFF files | View all CAFF files, View CAFF file, Delete CAFF file |
-| R2 | Users with admin rights can modify anyone's uploaded CAFF files | View all CAFF files, View CAFF file, Modify CAFF file |
-| R2 | Users with admin rights can delete anyone's comments written on CAFF files | View all CAFF files, View CAFF file, Delete comment |
+| R2 | Administrators can delete anyone's uploaded CAFF files | View all CAFF files, View CAFF file, Delete CAFF file |
+| R2 | Administrators can modify anyone's uploaded CAFF files | View all CAFF files, View CAFF file, Modify CAFF file |
+| R2 | Administrators can delete anyone's comments written on CAFF files | View all CAFF files, View CAFF file, Delete comment |
 
 # Security Requirements
 ## Confidentiality
@@ -34,11 +35,13 @@
 ## Integrity
 - Only administrators are allowed to modify uploaded CAFF files.
 - Only administrators are allowed to delete any uploaded CAFF file.
+- Only administrators are allowed to delete comments on CAFF files.
 - Users can only download CAFF files that they have already purchased.
 - Users can only delete their own uploaded CAFF files.
 - Users can only purchase CAFF files that they haven't already purchased.
 - Users cannot purchase their own uploaded CAFF files.
 - Anyone can comment and view other comments on any CAFF file.
+- Users can only upload CAFF files that consist of legal CIFF files.
 ## Availability
 - Users and administrators can interact with the webshop anytime.
 ## Authentication
@@ -58,4 +61,22 @@
 ### Human
 - Users
 ### Logical
-
+## Threats
+### Spoofing
+- Users try to download CAFF files that they haven't purchased
+- Users try to delete other user's CAFF files
+- User try to upload CAFF files as another user
+- Admins try to download CAFF files
+### Tampering
+- Changing the access rights of users
+- Faking unsuccessful authentication to look like it was successful
+- Trying to upload CAFF files with an illegal format
+- Intercepting HTTP responses from the server and replacing CAFF files with different ones
+### Repudiation
+- Trying to alter logs
+### Information disclosure
+- Intercepting HTTP requests or responses with CAFF file data in them and publish these on other websites
+### Denial of Service
+- Buffer overflow attacks: send more traffic to the server than it was build to withstand
+### Elevation of Privilege
+- Simple user tries to authenticate as administrator
