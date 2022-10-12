@@ -1,5 +1,5 @@
 # Use-Case
-
+![image](https://user-images.githubusercontent.com/61427905/195445279-5ebc9100-4f3f-4d18-82b0-0bdcf1009b7f.png)
 # Functional Requirements
 | ID | Description | Use-case |
 | ------------- | ------------- | ------------- |
@@ -33,6 +33,7 @@
 - The list of a user's uploaded CAFF files can only be viewed by the same user.
 - Users can only view their own user data.
 ## Integrity
+![image](https://user-images.githubusercontent.com/61427905/195445335-f77e43ae-0f2b-491f-8634-352ab74cedb6.png)
 - Only administrators are allowed to modify uploaded CAFF files.
 - Only administrators are allowed to delete any uploaded CAFF file.
 - Only administrators are allowed to delete comments on CAFF files.
@@ -61,6 +62,7 @@
 ### Human
 - Users
 ### Logical
+![image](https://user-images.githubusercontent.com/61427905/195446073-2719a480-c0c7-4cd1-868d-78e722027bf9.png)
 ## Threats
 ### Spoofing
 | ID | Description |
