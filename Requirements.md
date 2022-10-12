@@ -22,8 +22,9 @@
 | R2 | On the uploaded CAFF file's detailed view users can download CAFF file | View uploaded CAFF files, View uploaded CAFF file, Download CAFF file |
 | R2 | On the uploaded CAFF file's detailed view users can comment CAFF file | View uploaded CAFF files, View uploaded CAFF file, Comment CAFF file |
 | R2 | On the uploaded CAFF file's detailed view users can delete the CAFF file | View uploaded CAFF files, View uploaded CAFF file, Delete CAFF file |
-| R2 | Users with admin rights can delete anyone's uploaded CAFF files | View all CAFF file, Delete CAFF file |
-| R2 | Users with admin rights can modify anyone's uploaded CAFF files | View all CAFF file, Modify CAFF file |
+| R2 | Users with admin rights can delete anyone's uploaded CAFF files | View all CAFF files, View CAFF file, Delete CAFF file |
+| R2 | Users with admin rights can modify anyone's uploaded CAFF files | View all CAFF files, View CAFF file, Modify CAFF file |
+| R2 | Users with admin rights can delete anyone's comments written on CAFF files | View all CAFF files, View CAFF file, Delete comment |
 
 # Security Requirements
 ## Confidentiality
@@ -47,4 +48,14 @@
 - Deletion and modification of CAFF files are based on roles.
 ## Auditing
 - Interactions with CAFF files are logged.
+
+# Threat assessment
+## Assets
+### Physical
+- Servers
+- Physical computers that run the software
+- Network components
+### Human
+- Users
+### Logical
 
