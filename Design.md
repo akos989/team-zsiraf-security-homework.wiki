@@ -68,7 +68,7 @@
     * User is not admin: the comment shall not be deleted
   * Unauthenticated user tries to do this: the comment shall not be deleted
 
-## Security testing
+## Security testing // TODO
 
 * Frontend testing
 
