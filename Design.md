@@ -69,3 +69,9 @@
   * Unauthenticated user tries to do this: the comment shall not be deleted
 
 ## Security testing
+
+* Frontend testing
+
+* Backend testing
+
+* Native component testing
