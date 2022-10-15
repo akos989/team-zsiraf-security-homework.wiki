@@ -7,4 +7,28 @@
 
 ## Functional testing
 
+* Sign up
+
+* Login
+
+* View all CAFF files
+
+* View CAFF file
+
+* View purchased CAFF files
+
+* View uploaded CAFF files
+
+* Purchase CAFF file
+
+* Download CAFF file
+
+* Comment CAFF file
+
+* Delete CAFF file
+
+* Modify CAFF file
+
+* Delete comment
+
 ## Security testing
