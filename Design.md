@@ -8,8 +8,14 @@
 ## Functional testing
 
 * Sign up
+  * Valid email and password provided: new user shall be created
+  * Using an existing user's email: no user shall be created
+  * Providing weak password: no user shall be created
 
 * Login
+  * Using and existing user's email and password: the user shall be authenticated
+  * Providing an email that does not have a user associated to it: login shall fail
+  * Providing wrong password to a user that is identified by an email: login shall fail
 
 * View all CAFF files
 
