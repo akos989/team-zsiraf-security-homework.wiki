@@ -46,7 +46,7 @@
   * Unauthenticated user tries to do this: they shall not be able to download the CAFF file
 
 * Comment CAFF file
-  * Authenticated user tries to do this: new comment shall be added to the CAFF file
+  * Authenticated user tries to do this: new comment shall be created and associated to the CAFF file
   * Unauthenticated user tries to do this: no comment shall be created
 
 * Delete CAFF file
