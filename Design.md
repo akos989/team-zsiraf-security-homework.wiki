@@ -46,11 +46,26 @@
   * Unauthenticated user tries to do this: they shall not be able to download the CAFF file
 
 * Comment CAFF file
+  * Authenticated user tries to do this: new comment shall be added to the CAFF file
+  * Unauthenticated user tries to do this: no comment shall be created
 
 * Delete CAFF file
+  * Authenticated user tries to do this:
+    * User is admin: the CAFF file shall be deleted
+    * User owns the CAFF file: the CAFF file shall be deleted
+    * User is not admin and does not own the CAFF file: the CAFF file shall not be deleted
+  * Unauthenticated user tries to do this: the CAFF file shall not be deleted
 
 * Modify CAFF file
+  * Authenticated user tries to do this:
+    * User is admin: the CAFF file shall be modified
+    * User is not admin: the CAFF file shall not be modified
+  * Unauthenticated user tries to do this: the CAFF file shall not be modified
 
 * Delete comment
+  * Authenticated user tries to do this:
+    * User is admin: the comment shall be deleted
+    * User is not admin: the comment shall not be deleted
+  * Unauthenticated user tries to do this: the comment shall not be deleted
 
 ## Security testing
