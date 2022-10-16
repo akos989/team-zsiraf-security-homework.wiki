@@ -2,6 +2,12 @@
 ![component_diagram drawio (1)](https://user-images.githubusercontent.com/58511574/195619270-c165242a-2943-4c02-8124-d7c147ad5751.png)
 
 # Sequence diagrams // TODO
+### Register
+![sequence_diagrams-Register drawio](https://user-images.githubusercontent.com/58511574/196053747-d9ad4e65-ed53-4845-8407-974f475d1d28.png)
+
+### Login
+![sequence_diagrams-Login drawio](https://user-images.githubusercontent.com/58511574/196054272-22a18370-cfab-4363-8a9b-ddd420d97971.png)
+
 
 # Testing plan
 
