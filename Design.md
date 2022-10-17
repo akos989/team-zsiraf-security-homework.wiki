@@ -11,6 +11,10 @@
 ### File upload
 ![kép](https://user-images.githubusercontent.com/61523837/196108054-177d3c5c-cfd5-4a19-993d-36f98531a843.png)
 
+### File open
+![kép](https://user-images.githubusercontent.com/61523837/196109448-d7a5a186-99b9-414d-9341-caba0d14531e.png)
+
+
 ### File edit
 ![kép](https://user-images.githubusercontent.com/61523837/196108105-05ed6712-f4a4-46ef-b30d-4967e1d4633c.png)
 
