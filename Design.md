@@ -30,6 +30,13 @@
 ### Delete comment on file
 ![kép](https://user-images.githubusercontent.com/61523837/196108196-d9902313-f9c0-433e-bcc7-feeb421d12f9.png)
 
+### Purchase file
+![sequence_diagrams-File purchase drawio (1)](https://user-images.githubusercontent.com/58511574/196243013-c0a4529e-bc6d-4006-83bd-5227f48c88d5.png)
+
+
+### Download file
+![sequence_diagrams-File download drawio](https://user-images.githubusercontent.com/58511574/196244586-1a8ac3e3-def3-4254-97b4-6f30d274eaa9.png)
+
 
 # Testing plan
 
