@@ -1,5 +1,7 @@
 # Use-Case
 ![image](https://user-images.githubusercontent.com/61427905/195450609-e86384ca-0a01-4f1a-8e3f-25bbaf230f60.png)
+<p align="center">1. Use case diagram</p>
+
 # Functional Requirements
 | ID | Description | Use-case |
 | ------------- | ------------- | ------------- |
@@ -34,6 +36,8 @@
 - Users can only view their own user data.
 ## Integrity
 ![image](https://user-images.githubusercontent.com/61427905/195450711-27cae5d9-5a1c-4a85-bc3a-67ee2951b217.png)
+<p align="center">2. System boundaries</p>
+
 - Only administrators are allowed to modify uploaded CAFF files.
 - Only administrators are allowed to delete any uploaded CAFF file.
 - Only administrators are allowed to delete comments on CAFF files.
@@ -71,6 +75,8 @@
 - User data
 - CAFF files
 ![image](https://user-images.githubusercontent.com/61427905/196484706-c9e40373-caa1-49c0-90ba-ef0ab23db8ec.png)
+<p align="center">3. System data flow</p>
+
 ## Threats
 ### Spoofing
 | ID | Description |
