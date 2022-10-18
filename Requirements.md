@@ -65,10 +65,12 @@
 - Web server
 - User data handler
 - CAFF file handler
+- CAFF file parser
+- Payment component
 - Authentication component
 - User data
 - CAFF files
-![image](https://user-images.githubusercontent.com/61427905/195450756-6678b28c-6fc9-4463-bf54-38c24e90d702.png)
+![image](https://user-images.githubusercontent.com/61427905/196484424-1b2a7229-78b2-4ef7-973d-5905b3b7402d.png)
 ## Threats
 ### Spoofing
 | ID | Description |
