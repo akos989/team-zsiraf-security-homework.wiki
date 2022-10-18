@@ -1,4 +1,3 @@
-
 # Functional testing
 
 * Sign up
@@ -29,25 +28,27 @@
 
 * Purchase CAFF file
   * Authenticated user tries to do this:
-    * They have enough balance: they shall be the new owner of the CAFF file and the price shall be transferred from them to the previous owner
+    * They have enough balance: they shall receive ownership over the CAFF file and the price shall be transferred from them to the creator
     * They do not have enough balance: no changes shall be made
   * Unauthenticated user tries to do this: no changes shall be made
 
 * Download CAFF file
   * Authenticated user tries to do this:
-    * They own the CAFF file: they shall be able to download the CAFF file
-    * They do no own the CAFF file: they shall not be able to download the CAFF file
+    * They have ownership over the CAFF file: they shall be able to download the CAFF file
+    * They do no have ownnership over the CAFF file: they shall not be able to download the CAFF file
   * Unauthenticated user tries to do this: they shall not be able to download the CAFF file
 
 * Comment CAFF file
-  * Authenticated user tries to do this: new comment shall be created and associated to the CAFF file
+  * Authenticated user tries to do this:
+    * They have ownership over the CAFF file: new comment shall be created and associated to the CAFF file
+    * They do no have ownnership over the CAFF file: no comment shall be created
   * Unauthenticated user tries to do this: no comment shall be created
 
 * Delete CAFF file
   * Authenticated user tries to do this:
     * User is admin: the CAFF file shall be deleted
-    * User owns the CAFF file: the CAFF file shall be deleted
-    * User is not admin and does not own the CAFF file: the CAFF file shall not be deleted
+    * User is the creator of the CAFF file: the CAFF file shall be deleted
+    * User is not admin and is not the creator of the CAFF file: the CAFF file shall not be deleted
   * Unauthenticated user tries to do this: the CAFF file shall not be deleted
 
 * Modify CAFF file
