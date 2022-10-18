@@ -62,10 +62,14 @@
     * User is not admin: the comment shall not be deleted
   * Unauthenticated user tries to do this: the comment shall not be deleted
 
-# Security testing // TODO
+# Security testing
+* Frontend
+  - We plan to develop the frontend of the application in Angular. With Angular we will use the official coding style guide which is listed on this page: <https://angular.io/guide/styleguide>.
+* Backend
+  - The main backend of the application will be written in .NET Core with Microsoft's official coding conventions: <https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions>.
 
-* Frontend testing
+To keep the above mentioned Angular and C# standards we will integrate SonarLint as a plugin into the IDEs used for development.
 
-* Backend testing
-
-* Native component testing
+* Native component
+  - For the static analysis of the C++ component we will use SonarQube, which helps to find bugs and vulnerabilities.
+  - For dynamic testing purposes we will use Valgrind.
