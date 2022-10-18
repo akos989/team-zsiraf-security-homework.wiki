@@ -68,7 +68,7 @@
 * Backend
   - The main backend of the application will be written in .NET Core with Microsoft's official coding conventions: <https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions>.
 
-To keep the above mentioned Angular and C# standards we will integrate SonarLint as a plugin into the IDEs used for development.
+&emsp;&emsp; To keep the above mentioned Angular and C# standards we will integrate SonarLint as a plugin into the IDEs used for development.
 
 * Native component
   - For the static analysis of the C++ component we will use SonarQube, which helps to find bugs and vulnerabilities.
