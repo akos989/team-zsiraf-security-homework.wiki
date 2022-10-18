@@ -104,7 +104,6 @@
 ## Threat Countermeasures
 ### Authentication
 Related threats: T2, T3, T12
-Countermeasures:
 - Users have to log in to the webshop using email address and password
 - To protect passwords in case of data leaks passwords are stored int a hashed and salted way
 - Password policy is in place to require the users to use more difficult passwords
