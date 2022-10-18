@@ -70,7 +70,7 @@
 - Authentication component
 - User data
 - CAFF files
-![image](https://user-images.githubusercontent.com/61427905/196484424-1b2a7229-78b2-4ef7-973d-5905b3b7402d.png)
+![image](https://user-images.githubusercontent.com/61427905/196484706-c9e40373-caa1-49c0-90ba-ef0ab23db8ec.png)
 ## Threats
 ### Spoofing
 | ID | Description |
