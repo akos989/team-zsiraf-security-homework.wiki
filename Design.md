@@ -1,5 +1,5 @@
 # Component diagram
-![component_diagram drawio (2)](https://user-images.githubusercontent.com/58511574/196604595-b9fc0e68-abe2-4d7f-a0d3-3f4cec8ff2ec.png)
+![component_diagram drawio (3)](https://user-images.githubusercontent.com/58511574/196614286-1d030cca-bce3-4d20-8ef8-122606c3d92e.png)
 
 # Sequence diagrams
 ### Register
