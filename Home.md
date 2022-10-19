@@ -1,4 +1,4 @@
 # Wiki pages:
-- [Requirements and Threat Modelling Page](wiki/Requirements)
-- [Design Page](wiki/Design)
-- [Test Plan Page](wiki/Test%20plan)
+- [Requirements and Threat Modelling](wiki/Requirements)
+- [Design](wiki/Design)
+- [Test Plan](wiki/Testing%20plan)
