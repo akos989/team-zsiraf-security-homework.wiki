@@ -1,7 +1,7 @@
-# Component diagram -- CHECK!
-![component_diagram drawio (1)](https://user-images.githubusercontent.com/58511574/195619270-c165242a-2943-4c02-8124-d7c147ad5751.png)
+# Component diagram
+![component_diagram drawio (2)](https://user-images.githubusercontent.com/58511574/196604595-b9fc0e68-abe2-4d7f-a0d3-3f4cec8ff2ec.png)
 
-# Sequence diagrams // TODO
+# Sequence diagrams
 ### Register
 ![sequence_diagrams-Register drawio](https://user-images.githubusercontent.com/58511574/196053747-d9ad4e65-ed53-4845-8407-974f475d1d28.png)
 
