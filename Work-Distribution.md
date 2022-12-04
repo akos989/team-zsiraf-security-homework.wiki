@@ -1,0 +1,1 @@
+Everybody took part in planning and implementing the project equally.
